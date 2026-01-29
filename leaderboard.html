@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Leaderboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="topbar">
+  <div class="brand">
+    <span class="logo">🌍</span>
+    <span class="name">SafeVoyage</span>
+  </div>
+
+  <div class="nav-actions">
+    <button onclick="location.href='index.html'">Home</button>
+    <button onclick="location.href='game.html'">Game</button>
+    <button onclick="location.href='help.html'">Help</button>
+
+    <div class="profile" onclick="showProfile()">👤</div>
+    <button class="logout" onclick="logout()">Logout</button>
+  </div>
+</nav>
+
+
+<script>
+  if (!localStorage.getItem("currentUser")) location.href="login.html";
+</script>
+
+<nav>
+  <h3>🏆 Leaderboard</h3>
+  <a href="index.html">Home</a>
+</nav>
+
+<div class="glass game-box">
+  <p>Top safety scores will appear here.</p>
+  <p><i>Coming soon</i></p>
+</div>
+
+</body>
+</html>
+

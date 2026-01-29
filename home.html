@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SafeVoyage – Home</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css">
+</head>
+
+<body>
+
+<div id="offlineBadge" class="offline-badge hidden">⚠️ Offline Mode</div>
+
+<section class="hero">
+  <h2>Travel Smart. Travel Safe.</h2>
+  <p>Predictive alerts, live location, and instant help.</p>
+</section>
+
+<section class="glass" style="max-width:800px;margin:auto;">
+  <h3>💡 Safety Tip of the Day</h3>
+  <p id="safetyTip"></p>
+</section>
+
+<section class="glass" style="max-width:900px;margin:30px auto;">
+  <h3>📍 Live Location</h3>
+  <div id="map"></div>
+</section>
+
+<section class="features">
+  <div class="glass feature" onclick="startSOS()">🚨 One-Tap SOS</div>
+  <div class="glass feature" onclick="showAIRisk()">🧠 AI Risk</div>
+  <div class="glass feature" onclick="location.href='dashboard.html'">👮 Dashboard</div>
+  <div class="glass feature" onclick="toggleLanguage()">🌐 Language</div>
+</section>
+
+<section class="glass" style="max-width:800px;margin:auto;">
+  <h3>📞 Trusted Contacts</h3>
+  <input id="contactName" placeholder="Contact Name">
+  <input id="contactPhone" placeholder="Phone Number">
+  <button class="primary" onclick="addContact()">Add Contact</button>
+  <ul id="contactList"></ul>
+</section>
+
+<div id="toast"></div>
+
+<div id="sosModal" class="modal hidden">
+  <div class="glass modal-box">
+    <h3>🚨 Sending SOS in <span id="count">5</span></h3>
+    <button class="primary" onclick="cancelSOS()">Cancel</button>
+  </div>
+</div>
+
+<div id="aiModal" class="modal hidden">
+  <div class="glass modal-box">
+    <h3>🧠 AI Risk Assessment</h3>
+    <p id="riskText"></p>
+    <button class="primary" onclick="closeAI()">Close</button>
+  </div>
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

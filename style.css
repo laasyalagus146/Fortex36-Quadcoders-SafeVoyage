@@ -1,0 +1,235 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: white;
+  background: radial-gradient(circle at top, #1e3c72, #0f2027);
+}
+
+/* ================= TOP BAR ================= */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 28px;
+  background: rgba(0,0,0,0.35);
+  backdrop-filter: blur(14px);
+}
+
+.brand {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.nav-actions button {
+  background: none;
+  border: none;
+  color: white;
+  margin-left: 12px;
+  cursor: pointer;
+  opacity: 0.85;
+}
+
+.nav-actions button:hover {
+  opacity: 1;
+}
+
+/* ================= HERO ================= */
+.hero {
+  text-align: center;
+  padding: 70px 20px 40px;
+}
+
+.hero h2 {
+  font-size: 42px;
+}
+
+/* ================= GLASS ================= */
+.glass {
+  background: rgba(255,255,255,0.14);
+  backdrop-filter: blur(18px);
+  border-radius: 22px;
+  padding: 26px;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+  margin: 30px auto;
+  max-width: 900px;
+}
+
+/* ================= FEATURES ================= */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px,1fr));
+  gap: 18px;
+  padding: 20px;
+}
+
+.feature {
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.feature:hover {
+  transform: translateY(-4px);
+  background: rgba(255,255,255,0.18);
+}
+
+/* ================= MAP ================= */
+#map {
+  height: 320px;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+/* ================= BUTTONS ================= */
+.primary {
+  background: linear-gradient(90deg,#00c6ff,#0072ff);
+  border: none;
+  padding: 12px 26px;
+  border-radius: 30px;
+  color: white;
+  cursor: pointer;
+}
+
+.sos {
+  background: #e53935;
+  border: none;
+  padding: 20px 46px;
+  border-radius: 50px;
+  font-size: 22px;
+  color: white;
+  cursor: pointer;
+}
+
+/* ================= GAME ================= */
+.game-box {
+  max-width: 420px;
+  margin: 100px auto;
+  text-align: center;
+}
+
+.game-box h2 {
+  margin-bottom: 14px;
+}
+
+.game-box p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.game-box button {
+  width: 100%;
+  margin-top: 12px;
+}
+
+/* GAME LOGO */
+.game-logo {
+  font-size: 52px;
+  margin-bottom: 8px;
+  animation: pulseGlow 1.8s infinite;
+}
+
+@keyframes pulseGlow {
+  0%   { text-shadow: 0 0 10px rgba(0,198,255,0.6); }
+  50%  { text-shadow: 0 0 20px rgba(0,198,255,1); }
+  100% { text-shadow: 0 0 10px rgba(0,198,255,0.6); }
+}
+
+/* ================= TOAST ================= */
+#toast {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: rgba(0,0,0,0.85);
+  padding: 14px 20px;
+  border-radius: 12px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease;
+  z-index: 1000;
+}
+
+#toast.show {
+  opacity: 1;
+}
+
+/* ================= LOGIN ================= */
+.login-page {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.login-bg {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(0,198,255,0.25), transparent 45%),
+    radial-gradient(circle at 80% 80%, rgba(0,114,255,0.25), transparent 45%);
+}
+
+.login-card {
+  position: relative;
+  z-index: 2;
+  width: 380px;
+  padding: 34px;
+  border-radius: 22px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(18px);
+  text-align: center;
+  box-shadow: 0 30px 60px rgba(0,0,0,0.45);
+}
+
+.login-card input,
+.login-card select {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 14px;
+  border-radius: 14px;
+  border: none;
+}
+
+.secure-note {
+  margin-top: 14px;
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+/* ================= MODALS & OFFLINE ================= */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal-box {
+  max-width: 360px;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.offline-badge {
+  position: fixed;
+  top: 15px;
+  right: 15px;
+  background: #ff9800;
+  color: black;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  z-index: 1001;
+}
